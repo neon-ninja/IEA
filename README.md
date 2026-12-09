@@ -1,7 +1,7 @@
 # Summary of Changes — Professional Staff H–L IEA
 
 This document summarises the key changes to the Professional Staff Individual Employment
-Agreement (Bands H–L) across the four versions held in this repository.
+Agreement (Bands H–L) across the five versions held in this repository.
 
 ---
 
@@ -142,6 +142,13 @@ grievance changes**
 - **E3 (Field Work)**: Gender-neutral language adopted — "his/her place of residence" changed to
   "**their** place of residence".
 
+### Section F — Holidays and Leave
+- **F10 (Jury Service Leave) ⚠️**: The sentence giving **special leave on pay** for jury service
+  was **removed**, along with the requirement to pay court fees over to the Employer. The clause
+  goes from F10.1 straight to a new F10.3 (a pointer to the "Types of Leave and How to Apply"
+  intranet page), and there is no F10.2. Paid jury service leave came back in February 2027
+  (see below).
+
 ### Section G — General Provisions
 - **G6 (Employment Relationship Problems)**: The personal grievance timeframe for **sexual
   harassment** extended to **12 months** from the date the grievance occurs or comes to the
@@ -161,3 +168,164 @@ grievance changes**
   a reference to the notice period "as specified in this agreement", allowing for flexibility.
 - Minor wording tightening throughout (e.g., "retraining and/or alternatively early retirement"
   instead of "retraining and or alternatively").
+
+---
+
+## December 2024 → February 2027
+
+**Moderate update — new house style, high-income threshold deferral, jury service leave restored,
+sick leave changes and terminology clean-up**
+
+> **Note:** The University published an official [Summary of Key Changes (December 2026)](https://uoacollectiveagreements.blogs.auckland.ac.nz/files/2026/12/Professional-Staff-H-to-L-IEA-Summary-of-Key-Changes-December-2026.pdf)
+> for the February 2027 IEA. A copy is in this repository as
+> `Professional-Staff-H-to-L-IEA-Summary-of-Key-Changes-December-2026.pdf`. The items marked 📄
+> below come from, or are confirmed by, that official summary. Items without that mark were found
+> by comparing the IEA documents directly. The official summary either mentions none of them, or
+> covers them only as "minor changes for consistency across University agreements and to make
+> necessary corrections".
+
+### Whole agreement
+- 📄 Reformatted to follow the University's Style Guide (colours, font, logo, graphics, formatting).
+  The title is now "Professional Staff Bands H – L Individual Employment Agreement — February 2027",
+  and every page has a "Waipapa Taumata Rau | University of Auckland — Page X of 22" footer.
+  The layout changed on every page, so the text diff for this version is large, but most changed
+  lines are layout only.
+- 📄 Consistency edits throughout:
+  - Leave types are capitalised as defined terms: "Annual Leave", "Sick Leave",
+    "Long Service Leave", "Study Leave".
+  - "Kiwisaver" and "Unisaver" are now "KiwiSaver" and "UniSaver".
+  - List markers changed from (a)/(i) to a)/b).
+  - "Retiring leave" is now "retirement leave" in several places.
+  - Where the University acts as a party, it is now called "the Employer" (F2.5, F5.3, F9.1,
+    F13.4, F14.1, G5.1, G5.6, G6.5, G6.6, G6.8).
+- 📄 Hyperlinks added or updated, e.g. the superannuation page (B2.1), Tupu (D4.2.1),
+  Leave Plus (F2.6) and section 103 of the Employment Relations Act 2000 (G6.1).
+
+### Section A — Parties
+- **A1.2 (new)**: New coverage clause: *"This agreement applies to the following positions:
+  Professional Staff on bands H – L."* The old A1.2 is now A1.3. It now says "**any** applicable
+  collective agreement" where it used to say "the applicable collective agreement". The "A1 Parties"
+  sub-heading has been removed.
+
+### Section D — Remuneration
+- **D3.1**: Band remuneration ranges now apply "with effect from **1 February 2027**" (previously
+  1 February 2023).
+- **D3.2 (was D3.1.1)**: Ranges are reviewed "subject to market information and the Employer's
+  fiscal position". The leftover phrase "received during the term of the collective" was removed.
+- **D3.1.2 removed ⚠️**: The December 2024 promise that *"Remuneration ranges for 2024 will be
+  increased by a minimum of 3%"* has been deleted, and **no new minimum takes its place**. Range
+  increases are now entirely up to the Employer. The 2024 promise had already run its course, so
+  no current entitlement is lost. Even so, the February 2027 agreement guarantees no range increase
+  at all.
+- **D4**: Sub-clauses renumbered (D4.4 i./ii. → D4.4.1/D4.4.2) and "manager" capitalised. No change
+  in substance.
+
+### Section E — Allowances
+- **E1.1 (Special Duties Allowance)**: Now set out as a list: a) special duties; b) acting in a
+  higher-salaried role "which involves increased duties and responsibilities". "Shall" changed to
+  "will". No change in substance.
+- **E3.1 (Field Work)**: "shall mean" → "means".
+
+### Section F — Holidays and Leave
+- **F3.1 (Holidays falling during leave)**: The cross-reference for University paid parental leave
+  is corrected from F5 to **F7**, and "special leave on pay" now reads "special leave with pay".
+  This clause stops a public holiday from being deducted from paid leave. The old exception said it
+  did not apply to "annual or retiring leave" taken after the employee had stopped work before
+  leaving. The exception now names only "**Retirement Leave**". Read literally, a public holiday
+  that falls during Annual Leave at the end of employment is no longer excluded, so it is not
+  deducted from that leave.
+- **F4.2**: Drafting error fixed. The December 2024 text said "as set out in the and its subsequent
+  amendments"; it now names the **Holidays Act 2003**.
+- **F4.7 and a new medical certificate clause (Sick Leave)**: The old F4.7 has been split in two.
+  Staff must still notify sickness within 30 minutes of normal starting time, "wherever possible".
+  The new medical certificate clause is numbered "F4.9" in the document, although it sits between
+  F4.7 and F4.8. It makes two changes:
+  - **New ✅**: Where a medical certificate is required for an absence of **fewer than 3 consecutive
+    calendar days**, and the employee has not taken more Sick Leave than their Holidays Act 2003
+    entitlement, **the Employer will pay the cost of getting the certificate**. This writes down
+    the employer's existing obligation under s68 of the Holidays Act 2003.
+  - The misuse test has changed. It used to apply "If information is received which indicates that
+    the sick leave entitlement is being misused". It now applies "**Where the Employer has reason to
+    believe** that the Employee is misusing their Sick Leave", which rests on the Employer's own view
+    rather than on information it has received.
+- **F4.10 (Anticipated Sick Leave) ⚠️**: The old clause adjusted final pay only "if employees
+  **resign** before the next entitlement falls due". Under the new clause, the Employer "may make
+  appropriate deductions from the Employee's final pay, **including holiday pay**" if employment
+  **ends for any reason** before the next Sick Leave anniversary date. The clawback now covers
+  redundancy, dismissal and the end of a fixed term, not just resignation, and it names holiday pay
+  as something deductions can come from.
+- **F4.11.5 (Medical Incapacity)**: New sentence: the 3-month notice period for ending employment
+  on medical grounds *"may, either in whole or in part, be paid out in lieu"*.
+- **F4.11.3**: Drafting fix ("For Employees who are unfit to work…" → "Employees who are unfit to
+  work…").
+- **F5.1 (Retirement)**: "a minimum of three (3) months' notice" → "not less than 3 months' notice"
+  (same meaning).
+- **F6 (Retirement Leave)**: The cross-reference to Medical Incapacity is corrected from the
+  non-existent "F4.12" to **F4.11**. "Retiring Leave" is now "Retirement Leave" in F6.5–F6.6.
+  Grandparenting rules and entitlements are unchanged.
+- **F7 (Parental Leave)**: References to the "Parental Leave Policy and Procedures" now say
+  "Parental Leave Policy", and "Paid Parental Leave" is now lower case. The entitlement (up to nine
+  weeks) is unchanged.
+- **F8.1 (Long Service Leave) ⚠️**: The sentence *"The Employee's wishes concerning the timing of
+  leave will be met as far as possible."* has been **removed** from the Long Service Leave clause.
+  F2.3 still has a similar general statement in the Annual Leave clause. "Shall" changed to "will"
+  in F8.1 and F8.3.
+- **F10.2 (Jury Service Leave), restored ✅**: The December 2024 IEA had dropped the paid jury
+  service entitlement: F10.1 was followed directly by F10.3 (see the December 2022 → December 2024
+  section above). The February 2027 IEA brings it back as F10.2: *"Where an employee is required to
+  attend Jury Service, they will be entitled to special leave on pay."* Court fees go to the
+  Employer, except fees for service on a weekend or rostered day off, and the employee may keep any
+  expenses payments.
+  - Up to December 2022, paid leave applied only "if the request [to be excused] is refused by the
+    Courts". The new wording has no such condition.
+  - F10.3, the pointer to the "Types of Leave and How to Apply" intranet page, has been removed.
+- **F13.3**: Typo fixed ("each courses" → "each course").
+- **F15.1**: "Other Leave" → "other leave".
+
+### Section G — General Provisions
+- **G1.1**: "The University believes that the health, safety and wellbeing … is one of its highest
+  priorities" → "**The parties believe** that … is among their highest priorities".
+- **G5.1 (Deductions)**: Deductions may be made for a debt lawfully owed to the "**Employer**"
+  (previously "the University").
+- **G6.1(a) (Personal grievances)** 📄: The plain-language list of grievance types has been
+  removed. It covered unjustifiable dismissal, unjustifiable disadvantage, discrimination, sexual or
+  racial harassment, and duress over union membership. The clause now says only *"a personal
+  grievance (as defined by section 103(1) of the Employment Relations Act 2000)"*, with a link to the
+  legislation. The University says the old list was out of date after changes to the law. As a
+  result, the agreement no longer spells out the grounds for a grievance; staff have to look them up
+  in the Act.
+- **G6.3: high-income threshold note (new)** 📄 ⚠️:
+  - In February 2026 the Employment Relations Act 2000 was amended (ss 67I and 113A) to add a
+    "high-income threshold". Employees whose total remuneration meets or exceeds the threshold
+    ($200,000 a year at the date of the agreement) cannot raise personal grievances for unjustified
+    dismissal, or for unjustified disadvantage relating to a dismissal, unless agreed otherwise.
+  - Under the legislation this would apply automatically from **22 February 2027**.
+  - The new note says the Employer has agreed that these provisions **will not apply from February
+    2027 until 1 February 2029**, and that it is **putting off its decision** on whether to apply
+    the threshold.
+  - This is **a postponement, not a permanent opt-out**, and the agreement makes no commitment past
+    1 February 2029. After that date, staff at or above $200,000 total remuneration could lose these
+    grievance rights if the University decides to apply the threshold.
+- **G6.5, G6.6, G6.8**: "the University" → "the Employer" as the party that resolves problems,
+  requests mediation and appeals.
+- **G7 (Disciplinary Principles)**: "The Employer also agrees that:" no longer has its own clause
+  number (it was G7.3). Good Faith is now G7.3 and Definitions G7.4 (Misconduct G7.4.1, Serious
+  Misconduct G7.4.2). The list items are unchanged apart from capitalisation.
+
+### Appendix A — Redundancy Provisions
+- 📄 A reference and link to the **Review and Restructure Policy and Procedures** has been added at
+  the top of the Appendix.
+- **10(a)**: "the staff member may decline the offer" → "they may decline the offer". Other small
+  wording tidy-ups ("two-year" → "two year", "Annual leave" → "Annual Leave"). No change in
+  substance.
+
+### Numbering errors introduced in February 2027
+The official summary says clause ordering and clause references were corrected, but the February
+2027 text has several new numbering errors:
+- C1.6 is printed as "**C167**".
+- There is no D1.2; the clause after D1.1 is numbered "**D1.3**".
+- The new medical certificate clause is numbered "**F4.9**" but sits between F4.7 and F4.8. This
+  gives two clauses numbered F4.9 (the other is Anticipation of Sick Leave).
+- The Professional Fees clause under F17 is numbered "**F16.1**".
+- The stray words "the Employee" in G6.3 ("…coming to their notice. the Employee A written
+  submission…"), carried over from December 2024, are still there.
